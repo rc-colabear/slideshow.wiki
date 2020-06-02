@@ -1,4 +1,4 @@
-thank you for you help tagging photos for Remembering Louise!  To become a commenter, first go to Remembering Louise site and log in.  When you've done that, let me know so I can give you permissions to edit tags. The key to tagging is to not use spaces or any special characters; if you want to use multiple words, use an underscore "_" to separate them.
+thank you for you help tagging photos for Remembering Louise!  To become a commenter, first go to [Remembering Louise site and log in](https://rememberinglouise.com).  When you've done that, let me know so I can give you permissions to edit tags. The key to tagging is to not use spaces or any special characters; if you want to use multiple words, use an underscore "_" to separate them.
 
 * louise
 * frank_mary (Frank and Mary)
